@@ -22,6 +22,8 @@ dependencyCheck {
     suppressionFiles.add("cpg-suppressions.xml")
 }
 
+extra["opentelemetry.version"] = "1.67.0" // Fixes CVE-2026-118259.
+
 dependencies {
     implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
     implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.6.0")
