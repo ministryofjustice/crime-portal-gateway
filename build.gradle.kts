@@ -46,7 +46,7 @@ dependencies {
     implementation("com.sun.xml.bind:jaxb-impl:4.0.6") {
         exclude(group = "com.sun.xml.bind", module = "jaxb-core")
     }
-    implementation("jakarta.xml.bind:jakarta.xml.bind-api:4.0.5")
+    implementation("jakarta.xml.bind:jakarta.xml.bind-api:4.0.6")
 
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.23.0")
     implementation("io.sentry:sentry-spring-boot-4-starter:8.67.0")
