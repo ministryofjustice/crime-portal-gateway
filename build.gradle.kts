@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.3"
+    id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.4"
     kotlin("plugin.spring") version "2.5.0"
     kotlin("jvm") version "2.5.0"
 }
@@ -49,7 +49,7 @@ dependencies {
     implementation("jakarta.xml.bind:jakarta.xml.bind-api:4.0.6")
 
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.23.0")
-    implementation("io.sentry:sentry-spring-boot-4-starter:8.67.0")
+    implementation("io.sentry:sentry-spring-boot-4-starter:8.68.0")
 
     runtimeOnly("org.apache.ws.xmlschema:xmlschema-core:2.3.3")
     runtimeOnly("org.glassfish.jaxb:jaxb-runtime:4.0.6")
