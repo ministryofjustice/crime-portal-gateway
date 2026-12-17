@@ -23,6 +23,7 @@ dependencyCheck {
 }
 
 extra["opentelemetry.version"] = "1.67.0" // Fixes CVE-2026-118259.
+extra["glassfish-jaxb.version"] = "4.0.10" // Fixes CVE-2026-92877.
 
 dependencies {
     implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
@@ -43,10 +44,10 @@ dependencies {
 
     api("software.amazon.awssdk:s3")
     implementation("wsdl4j:wsdl4j:1.6.3")
-    implementation("com.sun.xml.bind:jaxb-impl:4.0.6") {
+    implementation("com.sun.xml.bind:jaxb-impl") {
         exclude(group = "com.sun.xml.bind", module = "jaxb-core")
     }
-    implementation("jakarta.xml.bind:jakarta.xml.bind-api:4.0.6")
+    implementation("jakarta.xml.bind:jakarta.xml.bind-api")
 
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.23.1")
     implementation("io.sentry:sentry-spring-boot-4-starter:8.68.0")
