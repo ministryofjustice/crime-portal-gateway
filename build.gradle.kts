@@ -27,8 +27,8 @@ extra["glassfish-jaxb.version"] = "4.0.10" // Fixes CVE-2026-92877.
 
 dependencies {
     implementation("uk.gov.justice.service.hmpps:hmpps-kotlin-spring-boot-starter:3.1.0")
-    implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.6.0")
-    implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-autoconfigure:7.6.0")
+    implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.7.0")
+    implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-autoconfigure:7.7.0")
 
     implementation("org.springframework.ws:spring-ws-security:5.1.0") {
         exclude(group = "org.bouncycastle", module = "bcprov-jdk18on")
