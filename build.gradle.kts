@@ -2,7 +2,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
-    id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.5"
+    id("uk.gov.justice.hmpps.gradle-spring-boot") version "11.1.6"
     kotlin("plugin.spring") version "2.5.0"
     kotlin("jvm") version "2.5.0"
 }
@@ -30,7 +30,7 @@ dependencies {
     implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-starter:7.7.0")
     implementation("uk.gov.justice.service.hmpps:hmpps-sqs-spring-boot-autoconfigure:7.7.0")
 
-    implementation("org.springframework.ws:spring-ws-security:5.1.0") {
+    implementation("org.springframework.ws:spring-ws-security:5.1.1") {
         exclude(group = "org.bouncycastle", module = "bcprov-jdk18on")
         exclude(group = "org.bouncycastle", module = "bcpkix-jdk18on")
         exclude(group = "org.bouncycastle", module = "bcutil-jdk18on")
@@ -40,7 +40,7 @@ dependencies {
             }
         }
     }
-    implementation("com.microsoft.azure:applicationinsights-web:3.7.10")
+    implementation("com.microsoft.azure:applicationinsights-web:3.7.11")
 
     api("software.amazon.awssdk:s3")
     implementation("wsdl4j:wsdl4j:1.6.3")
@@ -50,7 +50,7 @@ dependencies {
     implementation("jakarta.xml.bind:jakarta.xml.bind-api")
 
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.23.1")
-    implementation("io.sentry:sentry-spring-boot-4-starter:8.68.0")
+    implementation("io.sentry:sentry-spring-boot-4-starter:8.69.0")
 
     runtimeOnly("org.apache.ws.xmlschema:xmlschema-core:2.3.3")
     runtimeOnly("org.glassfish.jaxb:jaxb-runtime:4.0.6")
@@ -59,7 +59,7 @@ dependencies {
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testImplementation("org.springframework.boot:spring-boot-test-autoconfigure")
 
-    testImplementation("org.springframework.ws:spring-ws-test:5.1.0")
+    testImplementation("org.springframework.ws:spring-ws-test:5.1.1")
 }
 
 tasks {
